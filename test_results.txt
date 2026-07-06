@@ -1,0 +1,28 @@
+You: What is the total revenue?
+
+Chatbot:
+Microsoft Total Revenue:
+- 2023: $211.9 Billion
+- 2024: $245.1 Billion
+- 2025: $281.7 Billion
+
+You: What is the net income?
+
+Chatbot:
+Microsoft Net Income:
+- 2023: $72.4 Billion
+- 2024: $88.1 Billion
+- 2025: $101.8 Billion
+
+You: What are the total assets?
+
+Chatbot:
+Microsoft Total Assets:
+- 2023: $411.98 Billion
+- 2024: $512.16 Billion
+- 2025: $602.41 Billion
+
+You: What is the dividend?
+
+Chatbot:
+Sorry, I can only answer the predefined financial questions.
